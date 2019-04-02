@@ -1,16 +1,19 @@
 # Servidor Web para el Estudio de Zonas Metropolitanas
 ---
 
+El proyecto consiste en investigar, documentar e implementar un servidor web de recolección, almacenamiento y visualización de datos que funcione como instrumento para estudiar fenómenos de las metrópolis. El presente trabajo se enfoca en estudiar diferentes maneras de transmitir un dato recolectado a través de un sensor utilizando componentes pequeños y ligeros que para facilitar el monitoreo y muestreo. 
 
+Este instrumento tiene por objetivo ser una plataforma de medición de concentraciones de diferentes tipos de contaminantes detectados en una zona metropolitana.
 
-El proyecto consiste en investigar, documentar e implementar un servidor web de recolección, almacenamiento y visualización que funcione como instrumento para estudiar fenómenos de las metrópolis. El presente trabajo se enfocará estudiar los niveles de contaminantes que son emitidos diariamente en la zona metropolitana. Debido a que en la actualidad es un gran problema el nivel de contaminantes que hay en el aire, así como la expedición de contaminantes es nociva para la salud. Se de desarrollar un servidor web capaz de almacenar grandes cantidades de datos, y sea capaz de presentar los datos mediante una página web, con la ayuda de un GSBD, lenguajes de programación como HTML, JavaScript.
-
+Se muestra la parte inicial de desarrollo de un servidor web que implementa tecnología capaz de almacenar grandes cantidades de datos, y estos sean mostrados a través de una página web. con la ayuda de un GSBD, lenguajes de programación como HTML, JavaScript.
 
 ## Marco Teórico
 ---
 
-###Servidor Web
-Un servidor Web es un programa que utiliza el protocolo de transferencia de hiper texto, HTTP (Hypertext Transfer Protocol), para servir los archivos que forman páginas Web a los usuarios, en respuesta a sus solicitudes, que son reenviados por los clientes HTTP de sus computadoras. Este se encarga de gestionar de manera óptima, cualquier aplicación en el lado del servidor, por medio de conexiones bidireccionales y unidireccionales, síncronas o asíncronas, los servidores web surgieron, por la necesidad de estandarizar la comunicación entre diferentes lenguajes de programación o plataformas.
+### Servidor Web
+los servidores web surgieron, por la necesidad de estandarizar la comunicación entre diferentes lenguajes de programación o plataformas.
+
+Un servidor Web es un software que utiliza el protocolo estandarizado de transferencia de hiper texto, _HTTP (Hypertext Transfer Protocol)_, que comunica diferentes lenguajes y plataformas, además de almacenar y mostrar páginas Web cada vez que los usuarios lo solicitan a través de los clientes HTTP de sus computadoras. La respuesta de las solicitudes son reenviados por estos clientes. El servidor web se encarga de gestionar de manera óptima, cualquier aplicación en el lado del servidor, por medio de conexiones bidireccionales y unidireccionales, síncronas o asíncronas. 
 
 
 ### Gestor Base de Datos
@@ -21,17 +24,15 @@ El gestor de datos es un sistema de software invisible para el usuario final, co
 
 MySQL es un sistema de administración de bases de datos (Database Management System, DBMS) para bases de datos relacionales. MySQL es una de las base de datos más importantes actualmente en el mercado. Podemos definir a MySQL, como un gestor de base de datos relacional, multiusario y multihilo. Usada para mover grandes cantidades de información, muchos proyectos en Internet como Facebook o Twitter nacieron con este SGBD.
 
-
 #### Cassandra DB
 
 Cassandra DB ofrece un nivel muy elevado de compatibilidad para los clústeres que abarcan múltiples centros de datos, con la replicación asíncrona sin maestro, lo que permite operaciones de baja latencia para todos los clientes. Aunque uno de sus puntos fuertes es el rendimiento. Apache Cassandra está diseñada para ser ágil y estar siempre disponible para cualquier demanda procedente del internet de las cosas, la web y aplicaciones móviles, proporcionando a los negocios el respaldo necesario y a sus clientes un servicio óptimo.
 
-
 ## Materiales y Requerimientos
 
 ### Hardware
-	
-	Raspberry Pi 3
+
+    Raspberry Pi 3
     Sensor DHT11
     MicroSD
 
@@ -76,11 +77,6 @@ Antes de la instalación debemos tener actualizada la placa de desarrollo.
 Una vez acuatilzada la Raspberry Pi, instalaremos Apache.
 
 	sudo apt install apache2
-
-
-
-
-
 
 ```
 sudo apt update  
