@@ -1,4 +1,4 @@
-#Servidor Web para el Estudio de Zonas Metropolitanas
+# Servidor Web para el Estudio de Zonas Metropolitanas
 ---
 
 
@@ -6,7 +6,7 @@
 El proyecto consiste en investigar, documentar e implementar un servidor web de recolección, almacenamiento y visualización que funcione como instrumento para estudiar fenómenos de las metrópolis. El presente trabajo se enfocará estudiar los niveles de contaminantes que son emitidos diariamente en la zona metropolitana. Debido a que en la actualidad es un gran problema el nivel de contaminantes que hay en el aire, así como la expedición de contaminantes es nociva para la salud. Se de desarrollar un servidor web capaz de almacenar grandes cantidades de datos, y sea capaz de presentar los datos mediante una página web, con la ayuda de un GSBD, lenguajes de programación como HTML, JavaScript.
 
 
-##Marco Teórico
+## Marco Teórico
 ---
 
 ###Servidor Web
@@ -22,7 +22,7 @@ El gestor de datos es un sistema de software invisible para el usuario final, co
 MySQL es un sistema de administración de bases de datos (Database Management System, DBMS) para bases de datos relacionales. MySQL es una de las base de datos más importantes actualmente en el mercado. Podemos definir a MySQL, como un gestor de base de datos relacional, multiusario y multihilo. Usada para mover grandes cantidades de información, muchos proyectos en Internet como Facebook o Twitter nacieron con este SGBD.
 
 
-####Cassandra DB
+#### Cassandra DB
 
 Cassandra DB ofrece un nivel muy elevado de compatibilidad para los clústeres que abarcan múltiples centros de datos, con la replicación asíncrona sin maestro, lo que permite operaciones de baja latencia para todos los clientes. Aunque uno de sus puntos fuertes es el rendimiento. Apache Cassandra está diseñada para ser ágil y estar siempre disponible para cualquier demanda procedente del internet de las cosas, la web y aplicaciones móviles, proporcionando a los negocios el respaldo necesario y a sus clientes un servicio óptimo.
 
@@ -35,7 +35,7 @@ Cassandra DB ofrece un nivel muy elevado de compatibilidad para los clústeres q
     Sensor DHT11
     MicroSD
 
-###Software
+### Software
     Debian GNU/Linux
     Apache Cassandra 3.0
     OpenJDK 8
@@ -50,9 +50,9 @@ Cassandra DB ofrece un nivel muy elevado de compatibilidad para los clústeres q
     Protoboard
     
     
-###Desarrollo: Instalación de la paquetería
+### Desarrollo: Instalación de la paquetería
 
-####Instalación del Sistema Operativo 
+#### Instalación del Sistema Operativo 
 
 1. descargamos Raspbian de la página Web de Raspberry-Pi.
 2. Seleccionamos Raspbian Stretch with desktop and recommended software, en la opción Download ZIP.
