@@ -1,4 +1,6 @@
 
+
+
 # Prototipo de una unidad de monitoreo de contaminantes de bajo costo
 ![Unidad de monitoreo](http://www.tpenlace.mx/BackPortalEnlace/portales/images/blog/solEnl/84/84.jpg)
 Unidad de monitoreo
@@ -18,7 +20,7 @@ El prototipo recibirá los datos de contaminantes de la zona para posteriormente
 
 ## Marco teórico
 
-**Metrópoli:** -> Zona Metropolitana 
+**Metrópoli:** ->Sustituir pro  Zona Metropolitana 
 Este concepto es utilizado para nombrar a una ciudad principal de una provincia o de un estado respectivamente.
 
 **PM 2.5:**
