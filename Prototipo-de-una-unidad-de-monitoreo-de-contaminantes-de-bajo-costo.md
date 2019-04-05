@@ -18,7 +18,7 @@ El prototipo recibirá los datos de contaminantes de la zona para posteriormente
 
 ## Marco teórico
 
-**Metrópoli:**
+**Metrópoli:** -> Zona Metropolitana 
 Este concepto es utilizado para nombrar a una ciudad principal de una provincia o de un estado respectivamente.
 
 **PM 2.5:**
